@@ -2267,3 +2267,25 @@ button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
     .whatsapp-float { transition: none; }
 }
+
+
+/* ORBIT — multiplayer product preview */
+.orbit-preview {
+    background:
+        radial-gradient(ellipse at 50% 45%, rgba(75, 80, 150, .24), transparent 55%),
+        linear-gradient(135deg, #11121f, #080910 68%, #17101c);
+}
+.orbit-preview::before,
+.orbit-preview::after {
+    border-color: rgba(155, 145, 220, .28);
+}
+.orbit-preview .preview-topline,
+.orbit-preview .preview-eyebrow {
+    color: #c4c2e8;
+}
+.orbit-preview .preview-wordmark {
+    color: #f1efff;
+}
+.orbit-preview .preview-wordmark span {
+    color: #a89cff;
+}
